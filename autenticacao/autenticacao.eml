@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component inherit-compiler-output="true" inheritJdk="true">
+	<output-test url="file://$MODULE_DIR$/../../out/test/autenticacao"/>
+	<exclude-output/>
+	<contentEntry url="file://$MODULE_DIR$/../../autenticacao">
+		<excludeFolder url="file://$MODULE_DIR$/../../autenticacao/.gradle"/>
+		<excludeFolder url="file://$MODULE_DIR$/../../autenticacao/build"/>
+	</contentEntry>
+</component>
