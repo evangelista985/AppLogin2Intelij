@@ -4,5 +4,4 @@
 		<excludeFolder url="file://$MODULE_DIR$/../../autenticacao/.gradle"/>
 		<excludeFolder url="file://$MODULE_DIR$/../../autenticacao/build"/>
 	</contentEntry>
-	<contentEntry url="file://$MODULE_DIR$/../../autenticacao"/>
 </component>
