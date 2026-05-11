@@ -29,5 +29,14 @@ class UsuarioController {
     fun findByEmail(email: String): ResponseEntity<UsuarioEntity> {
         return ResponseEntity.ok(repository?.findByEmail(email))
     }
+    @PostMapping("/login")
+    fun login(@RequestBody user: UsuarioEntity): ResponseEntity<Any> {
+        val usuario = repository?.findByEmail(user.email?:"")
+        return if (usuario != null && usuario.senha == user.senha) {
+            ResponseEntity.ok(usuario)
+        } else {
+            ResponseEntity.status(401).body(mapOf("erro" to "E-mail ou senha inválidos"))
+        }
+    }
 
 }
